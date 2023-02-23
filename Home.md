@@ -2,4 +2,5 @@
 
 - [x] add router
 - [x] update path base on location 
-- [ ]  language options 
+- [ ] Language options 
+- [ ] Fix the layout sizes 
